@@ -1,0 +1,7 @@
+build
+build2
+build3
+log
+.vs
+x64
+*.bat*.pdb

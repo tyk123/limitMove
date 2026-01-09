@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\src">
+      <UniqueIdentifier>{1f45e922-a918-490a-97ed-864410e64f85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\src\td">
+      <UniqueIdentifier>{71239be0-8b9f-4e34-ac0c-1a75bb34cb2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\src\md">
+      <UniqueIdentifier>{d2a3dec6-d2f0-4a92-8b29-1bd50b9c4ee0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\src\ts">
+      <UniqueIdentifier>{407ad296-9aad-422e-9842-533b257f6cae}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleApplication1.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\md\md.cpp">
+      <Filter>源文件\src\md</Filter>
+    </ClCompile>
+    <ClCompile Include="src\td\td.cpp">
+      <Filter>源文件\src\td</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app.h">
+      <Filter>源文件\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app.cpp">
+      <Filter>源文件\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\queue.cpp">
+      <Filter>源文件\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ts\ts.cpp">
+      <Filter>源文件\src\ts</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\td\td.h">
+      <Filter>源文件\src\td</Filter>
+    </ClInclude>
+    <ClInclude Include="src\md\md.h">
+      <Filter>源文件\src\md</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util_log.h">
+      <Filter>源文件\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils_common.h">
+      <Filter>源文件\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\queue.h">
+      <Filter>源文件\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ts\ts.h">
+      <Filter>源文件\src\ts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\timer.h">
+      <Filter>源文件\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\struct.h">
+      <Filter>源文件\src</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

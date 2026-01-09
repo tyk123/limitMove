@@ -1,0 +1,9 @@
+#include <kmax_base.h>
+#include <kmax_defines.h>
+#include <kmax_query.h>
+#include <kmax_reportlist.h>
+#include <kmax_strategy.h>
+#include <kmax_trade.h>
+#include <kmax_types.h>
+#include <kmax_error.h>
+#include <kmax_algo.h>

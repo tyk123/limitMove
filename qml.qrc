@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource>
+        <file>main.qml</file>
+        <file>trading.qml</file>
+        <file>tswatch.qml</file>
+        <file>tsparam.qml</file>
+        <file>risk.qml</file>
+    </qresource>
+</RCC>
